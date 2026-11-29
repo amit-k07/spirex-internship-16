@@ -1,0 +1,133 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(135deg, #141e30, #243b55);
+    padding: 20px;
+}
+
+.calculator {
+    width: 340px;
+    max-width: 100%;
+    padding: 25px;
+    background: #1c1c2b;
+    border-radius: 25px;
+    box-shadow: 0 20px 50px rgba(0,0,0,0.4);
+}
+
+.calculator h2 {
+    color: white;
+    text-align: center;
+    margin-bottom: 20px;
+    letter-spacing: 2px;
+}
+
+.display {
+    width: 100%;
+    min-height: 100px;
+    background: #10101a;
+    border-radius: 15px;
+    margin-bottom: 20px;
+    padding: 15px;
+    color: white;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    align-items: flex-end;
+    overflow: hidden;
+}
+
+.previous {
+    color: #888;
+    font-size: 16px;
+    min-height: 24px;
+}
+
+.current {
+    font-size: 35px;
+    font-weight: bold;
+    max-width: 100%;
+    overflow-x: auto;
+    white-space: nowrap;
+}
+
+.buttons {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 12px;
+}
+
+button {
+    height: 65px;
+    border: none;
+    border-radius: 15px;
+    font-size: 22px;
+    font-weight: 600;
+    cursor: pointer;
+    background: #303044;
+    color: white;
+    transition: 0.2s;
+}
+
+button:hover {
+    background: #45455e;
+    transform: translateY(-3px);
+}
+
+button:active {
+    transform: scale(0.94);
+}
+
+.operator {
+    background: #ff9f43;
+}
+
+.operator:hover {
+    background: #e88a2e;
+}
+
+.clear {
+    background: #ff4757;
+}
+
+.clear:hover {
+    background: #e63946;
+}
+
+.equal {
+    background: #2ed573;
+    grid-column: span 2;
+}
+
+.equal:hover {
+    background: #20bf6b;
+}
+
+.delete {
+    background: #6c5ce7;
+}
+
+@media (max-width: 380px) {
+
+    .calculator {
+        padding: 18px;
+    }
+
+    button {
+        height: 58px;
+        font-size: 19px;
+    }
+
+    .current {
+        font-size: 28px;
+    }
+}
